@@ -7,7 +7,8 @@ This repository is the live website for Bridgevity, owned by Lisa Nunn. Anything
 1. Read `DESIGN.md`. It is the source of truth for colours, type, spacing, motion, voice and components.
 2. Read the part of `index.html` you are changing.
 3. For anything visual (layout, colour, type, illustrations, motion), describe the change and agree it with the person first. Make it only once they say go.
-4. Small wording changes can be made straight away, but keep to the voice in `DESIGN.md`.
+4. Small wording changes are fine, but keep to the voice in `DESIGN.md`.
+5. **Always show a preview and wait for a clear go before changing `main`.** Make a private preview of the whole page with the change, loading images from `https://bridgevity.co.uk/assets/` so it looks right. Only commit to `main` once the person has said go.
 
 ## How the site is built
 
