@@ -1,34 +1,301 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bridgevity · Coming soon</title>
-  <meta name="description" content="Bridgevity. Coming soon.">
-  <style>
-    :root { color-scheme: light dark; }
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #f6f4ef;
-      color: #1f2a2e;
-      text-align: center;
-    }
-    h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); letter-spacing: -0.02em; font-weight: 700; }
-    p { margin-top: 1rem; font-size: 1.125rem; opacity: 0.7; }
-    @media (prefers-color-scheme: dark) {
-      body { background: #161b1d; color: #eef1ef; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgevity® · Human coaches at an accessible cost</title>
+<meta name="description" content="Bridgevity® matches purpose-led businesses and individuals with qualified human coaches at rates well below commercial coaching. Speak to founder Lisa Nunn.">
+<meta property="og:title" content="Bridgevity® · Human coaches at an accessible cost">
+<meta property="og:description" content="Qualified coaches for B Corps, charities, CICs, purpose-driven SMEs and individuals, at rates that work.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://bridgevity.co.uk/">
+<meta property="og:url" content="https://bridgevity.co.uk/">
+<meta property="og:image" content="https://bridgevity.co.uk/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Bridgevity® logo on cream, with hand-drawn illustrations of a light bulb held in hands, a team and growing shoots">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bridgevity.co.uk/assets/og-image.jpg">
+<meta name="theme-color" content="#f8eedc">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#f8eedc;--cream-soft:#fcf7ee;--sand:#f3e1bc;--black:#000000;--ink:#1e1c19;--ink-soft:#68635b;--marigold:#e4a013;--sage:#7e965b;--clay:#d2814a;--sage-soft:#e5eade;--clay-soft:#f6e6db;--sage-text:#516d18;--clay-text:#9d4d00;--shadow-card:0 1px 2px rgba(30,28,25,.06),0 8px 24px rgba(30,28,25,.06);--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;background:var(--cream)}
+body{margin:0;min-height:100vh;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Nunito Sans",system-ui,sans-serif;font-weight:800;color:var(--ink);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--pad)}
+.band{padding-block:clamp(56px,7vw,96px)}
+.script{font-family:Caveat,cursive;font-size:clamp(24px,2.2vw,28px);color:var(--clay-text);line-height:1.2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:10px 24px;border-radius:999px;background:var(--ink);color:var(--cream);font:700 15px/1.25 "Nunito Sans",sans-serif;text-decoration:none;text-align:left;transition:background .2s,color .2s}
+.btn:hover{background:var(--marigold);color:var(--ink)}
+.btn.gold{background:var(--marigold);color:var(--ink)}.btn.gold:hover{background:var(--cream);color:var(--ink)}
+a:focus-visible,.btn:focus-visible{outline:2.5px solid var(--ink);outline-offset:3px}
+.more a:focus-visible{outline-color:var(--marigold)}
+::selection{background:var(--marigold);color:var(--ink)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:var(--ink);color:var(--cream);padding:8px 12px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.reg{font-size:.7em;vertical-align:.45em;line-height:0;margin-left:.03em;font-weight:400}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Bridgevity</h1>
-    <p>Coming soon.</p>
-  </main>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:rgba(248,238,220,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:box-shadow .3s}
+.bar.scrolled{box-shadow:var(--shadow-card)}
+.top{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.4vw,28px);padding-block:14px}
+.top .logo{width:clamp(150px,15vw,180px)}
+.top nav{display:flex;align-items:center;gap:clamp(14px,2vw,24px)}
+.top nav a.plain{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;padding:10px 0}
+.top nav a.plain:hover{text-decoration:underline;text-decoration-color:var(--marigold);text-decoration-thickness:1.5px;text-underline-offset:6px}
+.top .btn{min-height:42px;padding:8px 20px;font-size:15px}
+@media(max-width:560px){.top{justify-content:space-between}.top nav a.plain{display:none}}
+</style>
+<div class="bar"><header class="wrap top">
+  <a href="#top" aria-label="Bridgevity home"><img class="logo" src="assets/logo.svg" width="371" height="120" alt="Bridgevity"></a>
+  <nav aria-label="Main">
+    <a class="plain" href="#how">How it works</a>
+    <a class="btn" href="https://cal.com/30-minute-chat/bridgevity%C2%AE" target="_blank" rel="noopener">Let’s Talk</a>
+  </nav>
+</header></div>
+
+<main id="main">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(24px,5vw,72px);padding-block:clamp(48px,7vw,96px) clamp(56px,7vw,96px)}
+.hero h1{font-size:clamp(38px,4.6vw,56px);line-height:1.05;margin:10px 0 22px}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.6;max-width:34em;margin-bottom:30px}
+.hero .bulb{width:100%;max-width:340px;justify-self:center}
+.bulb{display:grid}
+.bulb img{grid-area:1/1;width:100%;height:auto}
+.bulb.wait img{opacity:0}
+.bulb.play .l-bulb{transform-origin:53% 58%;animation:bulbIn .8s cubic-bezier(.22,1,.36,1) both}
+.bulb.play .l-spark{transform-origin:50% 34%;animation:sparkIn .8s cubic-bezier(.22,1,.36,1) .6s both}
+.bulb.play .l-arms{animation:armsIn .8s cubic-bezier(.22,1,.36,1) both}
+@keyframes bulbIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@keyframes armsIn{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes sparkIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .bulb{order:-1;max-width:210px}}
+</style>
+<section class="wrap hero" id="top" aria-labelledby="h1">
+  <div>
+    <p class="script">Unlocking business longevity, together.</p>
+    <h1 id="h1">Human coaches at an accessible cost</h1>
+    <p class="lede">Bridgevity<span class="reg">®</span> exists so that purpose-led businesses, and the coaches who partner with them, can grow, with no one locked out by cost or access.</p>
+    <a class="btn" href="https://cal.com/30-minute-chat/bridgevity%C2%AE" target="_blank" rel="noopener">Let’s Talk</a>
+  </div>
+  <div class="bulb" role="img" aria-label="Hand-drawn light bulb with rays of light, held in two cupped hands">
+    <img class="l-spark" src="assets/hero-spark.webp" width="760" height="975" alt="">
+    <img class="l-bulb" src="assets/hero-bulb.webp" width="760" height="975" alt="">
+    <img class="l-arms" src="assets/hero-arms.webp" width="760" height="975" alt="">
+  </div>
+</section>
+
+<style>
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.offer{background:var(--cream-soft);border-radius:22px;box-shadow:var(--shadow-card);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.pill{margin-left:-15px;padding:6px 15px;font-size:13px;font-weight:700;line-height:1.5;background:center/100% 100% no-repeat}
+.pill.sage{background-image:url(assets/tag-business.webp);color:var(--sage-text)}.pill.clay{background-image:url(assets/tag-individuals.webp);color:var(--clay-text)}
+.offer h2{font-size:clamp(24px,2.3vw,28px);margin-top:4px}
+.offer p{max-width:32em}
+.note{background:var(--sand);border-radius:20px;margin:clamp(24px,3vw,36px) 0 0;padding:22px clamp(20px,3vw,32px);color:var(--ink);font-size:17px;line-height:1.6}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" aria-label="Who Bridgevity is for" style="padding-bottom:clamp(56px,7vw,96px)">
+  <div class="offers">
+    <article class="offer">
+      <span class="pill sage">For purpose-led businesses</span>
+      <h2>A coach in everyone’s corner, from founder to newest hire</h2>
+      <p>Purpose-driven SMEs, B Corps, CICs and charities who want to invest in their people. Qualified coaches matched to your requirements at a price and timeline that works now.</p>
+    </article>
+    <article class="offer">
+      <span class="pill clay">For individuals</span>
+      <h2>A coach just for you</h2>
+      <p>Whether your employer can’t fund coaching or you’d rather keep it personal, you can work with a Bridgevity<span class="reg">®</span> coach directly, at rates that work for you.</p>
+    </article>
+  </div>
+  <p class="note">Bridgevity<span class="reg">®</span> keeps the bridge standing by ensuring our rates sit well below commercial coaching so more of your people get a coach and our coaches are paid fairly.</p>
+</section>
+
+<style>
+.how{padding-top:0}
+.how h2,.help h2{font-size:clamp(30px,3.2vw,40px)}
+.how h2,.help h2,.help>.script,.matters h2{text-align:center}
+.steps{list-style:none;margin:clamp(36px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.steps li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;max-width:330px;margin-inline:auto}
+.num{width:72px;height:72px;background:url(assets/blob2-1.webp) center/contain no-repeat;display:grid;place-items:center;font:600 40px/1 Caveat,cursive;color:var(--ink);margin-bottom:8px}
+.steps li:nth-child(2) .num{background-image:url(assets/blob2-2.webp);width:74px;height:82px;margin-top:-5px;margin-bottom:3px}
+.steps li:nth-child(3) .num{background-image:url(assets/blob2-3.webp)}
+.steps h3{font-size:clamp(18px,1.6vw,20px);line-height:1.3}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <h2 id="h-how">How it works</h2>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><h3>We talk</h3><p>A proper conversation with Lisa about you or your people and what you need. No charge, no pressure.</p></li>
+      <li><span class="num" aria-hidden="true">2</span><h3>We match</h3><p>Each person meets a coach who fits, with a free chemistry call to be sure it feels right.</p></li>
+      <li><span class="num" aria-hidden="true">3</span><h3>We coach</h3><p>One-to-one coaching for individuals, and team sessions shaped around what you or your team needs. Simple booking, clear terms, no surprises.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.matters{background:var(--sand)}
+.matters .intro{max-width:44em;margin:14px auto clamp(32px,4vw,44px);text-align:center;color:var(--ink);font-size:clamp(18px,1.6vw,20px);line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,20px);margin:0}
+.stat{background:var(--cream-soft);border-radius:18px;box-shadow:var(--shadow-card);padding:24px 24px 22px}
+.stat b{display:block;font-variant-numeric:tabular-nums;font-size:clamp(30px,3.2vw,40px);font-weight:800;line-height:1.15;color:var(--sage-text);margin-bottom:10px}
+.stat p{font-size:15px;line-height:1.5;color:var(--ink)}
+.stat small{display:block;margin-top:12px;font-size:13px;line-height:1.5;color:var(--ink-soft)}
+.matters .growth{width:min(420px,90%);margin:clamp(20px,3vw,32px) auto 4px}
+.growth.reveal{transform:translateY(32px);transition-duration:.8s;transition-timing-function:cubic-bezier(.22,1,.36,1)}
+.growth.reveal.in{transform:none}
+.matters .close{font-family:Caveat,cursive;font-size:clamp(24px,2.2vw,28px);line-height:1.2;color:var(--clay-text);font-weight:400;max-width:44em;margin-inline:auto;text-align:center}
+@media(max-width:860px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band matters" aria-labelledby="h-matters">
+  <div class="wrap">
+    <h2 id="h-matters" class="script" style="font-weight:400">Why it matters</h2>
+    <p class="intro">In purpose-led businesses, every pound goes into the impact, so the people delivering it often go without. Yet your impact is only as strong as your people.</p>
+    <div class="stats">
+      <div class="stat"><b>10%</b><p>of UK employees are engaged at work, against a global average of 20%</p><small>Source: Gallup, State of the Global Workplace 2026</small></div>
+      <div class="stat"><b>44%</b><p>of UK employers say keeping good people has got harder. The answer is growing the people you already have.</p><small>Source: CIPD, 2026</small></div>
+      <div class="stat"><b>94</b><p>days of lost output from one bad hire. That’s three months your team can’t get back.</p><small>Source: REC, Good Hiring Matters 2026</small></div>
+    </div>
+    <img class="growth" src="assets/growth.webp" width="900" height="740" alt="Hand-drawn seedlings growing taller along a rising curve">
+    <p class="close">Together we build strong people foundations before the fires start.</p>
+  </div>
+</section>
+
+<style>
+.help h2{margin-top:6px}
+.areas{list-style:none;padding:0;margin:clamp(32px,4vw,48px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,18px);text-align:left}
+.areas li{background:var(--cream-soft);border-radius:18px;box-shadow:var(--shadow-card);padding:20px 20px 24px;min-height:112px;font-weight:700;font-size:17px;line-height:1.6;color:var(--ink)}
+.areas li::before{content:"";display:block;width:18px;height:18px;background:url(assets/dot-1.webp) left center/contain no-repeat;margin-bottom:12px}
+.areas li:nth-child(2)::before{background-image:url(assets/dot-2.webp)}
+.areas li:nth-child(3)::before{background-image:url(assets/dot-3.webp)}
+.areas li:nth-child(4)::before{background-image:url(assets/dot-4.webp)}
+.areas li:nth-child(5)::before{background-image:url(assets/dot-5.webp)}
+.areas li:nth-child(6)::before{background-image:url(assets/dot-6.webp)}
+.areas li:nth-child(7)::before{background-image:url(assets/dot-7.webp)}
+.areas li:nth-child(8)::before{background-image:url(assets/dot-8.webp)}
+.team{width:min(440px,90%);margin:clamp(28px,4vw,44px) auto 0;display:grid}
+.team img{grid-area:1/1;width:100%;height:auto}
+.team.reveal{opacity:1;transform:none}
+.team.reveal img{opacity:0;transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.team.reveal .t-people{transform:translateY(32px)}
+.team.reveal .t-bulb{transform:scale(.85);transform-origin:48% 57%;transition-delay:.55s}
+.team.reveal.in img{opacity:1;transform:none}
+@media(max-width:900px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.areas li{padding:16px}}
+</style>
+<section class="band wrap help" aria-labelledby="h-help">
+  <p class="script">One team, many strengths</p>
+  <h2 id="h-help">What our coaches can help with</h2>
+  <ul class="areas">
+    <li>Leadership at every level</li>
+    <li>Career moments that matter</li>
+    <li>Leading through change</li>
+    <li>Performance</li>
+    <li>Values, confidence and emotions</li>
+    <li>Health and wellbeing</li>
+    <li>Teams, culture and workshops</li>
+    <li>Life balance</li>
+  </ul>
+  <div class="team" role="img" aria-label="Hand-drawn circle of raised hands around a glowing light bulb">
+    <img class="t-people" src="assets/team-people.webp" width="850" height="647" alt="">
+    <img class="t-bulb" src="assets/team-bulb.webp" width="850" height="647" alt="">
+  </div>
+</section>
+
+<style>
+.coaches{background:var(--cream-soft);border-radius:20px;box-shadow:var(--shadow-card);max-width:960px;margin:0 auto;padding:22px clamp(20px,3vw,32px);display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;color:var(--ink)}
+.coaches p{flex:1 1 380px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);white-space:nowrap}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.more{background:var(--ink);color:var(--cream);border-radius:24px;max-width:1080px;margin:clamp(28px,3vw,40px) auto 0;padding:clamp(28px,4vw,48px) clamp(24px,4.5vw,56px);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:28px clamp(32px,4.5vw,56px)}
+.person{display:flex;align-items:center;gap:22px}
+.person img{width:134px;height:134px;object-fit:cover;object-position:50% 50%;border-radius:50%;box-shadow:0 0 0 1px var(--cream-soft);flex:none}
+.person p{line-height:1.6;font-size:17px}
+.person b{color:var(--cream);font-weight:700}
+.person a{color:var(--marigold);font-weight:700;text-decoration-color:currentColor;text-decoration-thickness:1.5px;text-underline-offset:4px;transition:color .2s}
+.person a:hover{color:var(--cream)}
+.ask{border-left:1px solid rgba(248,238,220,.15);padding-left:clamp(32px,4.5vw,56px)}
+.more h2{color:var(--cream);font-size:clamp(24px,2.3vw,28px);margin-bottom:8px}
+.ask p{margin-bottom:22px;font-size:17px;line-height:1.6}
+@media(max-width:820px){.more{grid-template-columns:minmax(0,1fr)}.ask{border-left:0;padding-left:0;border-top:1px solid rgba(248,238,220,.15);padding-top:28px}.person img{width:104px;height:104px}}
+</style>
+<section class="wrap" aria-label="Get in touch" style="padding-bottom:clamp(20px,2.5vw,28px)">
+  <div class="coaches">
+    <p>Are you a qualified coach building your practice? We’d love to hear from you.</p>
+    <a class="btn ghost" href="mailto:lisa@bridgevity.co.uk">Get in touch</a>
+  </div>
+  <div class="more" id="contact">
+    <div class="person">
+      <img src="assets/lisa.webp" width="134" height="134" alt="Lisa Nunn, founder of Bridgevity">
+      <p><b>Lisa Nunn</b> (founder)<br>
+        <a href="mailto:lisa@bridgevity.co.uk">lisa@bridgevity.co.uk</a><br>
+        <a href="https://www.linkedin.com/in/lisa-nunn-65a76917/" target="_blank" rel="noopener" aria-label="Lisa Nunn on LinkedIn">LinkedIn</a></p>
+    </div>
+    <div class="ask">
+      <h2>Want to know more?</h2>
+      <p>Speak to Lisa to learn more about our coaches and rates.</p>
+      <a class="btn gold" href="https://cal.com/30-minute-chat/bridgevity%C2%AE" target="_blank" rel="noopener">Let’s Talk</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{display:flex;justify-content:space-between;align-items:center;gap:8px 32px;flex-wrap:wrap;padding-block:12px 40px;max-width:1080px}
+footer small{font-size:13px;line-height:1.5;color:var(--ink-soft)}
+@media(max-width:600px){footer{flex-direction:column;align-items:center;text-align:center}footer .credit-row{align-self:stretch}}
+footer .credit-row{flex-basis:100%;text-align:center;font-size:13px;line-height:1.5;color:var(--ink-soft);margin-top:20px;padding-top:16px;border-top:1px solid rgba(104,99,91,.25)}
+footer .credit{color:var(--ink-soft);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:4px 0}
+footer .credit:hover{color:var(--ink)}</style>
+<footer class="wrap">
+  <p class="script">Unlocking business longevity, together.</p>
+  <small>Bridgevity<span class="reg">®</span> Ltd · Registered in England and Wales 17455245</small>
+  <p class="credit-row">Drawn To Life with <a class="credit" href="https://asispatel.com" rel="noopener">Asis Patel</a></p>
+</footer>
+<script>{
+  const bar=document.querySelector('.bar');
+  const onScroll=()=>bar.classList.toggle('scrolled',scrollY>8);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm&&'IntersectionObserver' in window){
+    const nums=document.querySelectorAll('.stat b');
+    const roll=el=>{
+      const m=el.textContent.trim().match(/^(\d+)(.*)$/); if(!m) return;
+      const end=+m[1], suf=m[2], dur=1400, t0=performance.now();
+      el.setAttribute('aria-label',el.textContent.trim());
+      const step=t=>{const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e)+suf;if(p<1)requestAnimationFrame(step)};
+      el.textContent='0'+suf; requestAnimationFrame(step);
+    };
+    const nio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){roll(e.target);nio.unobserve(e.target)}},{threshold:.6});
+    nums.forEach(n=>nio.observe(n));
+  }
+  if(!calm){
+    const b=document.querySelector('.bulb');
+    if(b){const imgs=[...b.querySelectorAll('img')];b.classList.add('wait');Promise.all(imgs.map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>{b.classList.remove('wait');b.classList.add('play')})}
+  }
+  if(!calm&&'IntersectionObserver' in window){
+    const els=document.querySelectorAll('.offer,.note,.steps li,.stat,.areas li,.coaches,.more');
+    const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+    const late=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');late.unobserve(e.target)}},{threshold:.55});
+    document.querySelectorAll('.team,.growth').forEach(el=>{el.classList.add('reveal');late.observe(el)});
+  }
+}</script>
 </body>
 </html>
