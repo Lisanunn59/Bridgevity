@@ -25,7 +25,7 @@ This repository is the live website for Bridgevity, owned by Lisa Nunn. Anything
 - **No pure white on the page.** Cards are `--cream-soft`.
 - **Motion plays once and never loops**, and must stay off for people who prefer reduced motion.
 - **Write the name as Bridgevity®.** In page text the ® is wrapped as `<span class="reg">®</span>`, so it shows smaller and raised like the logo. Don't use a full-size ®.
-- **"Let's Talk" opens Lisa's booking page** (`https://cal.com/30-minute-chat/bridgevity%C2%AE`). Don't change the link unless Lisa gives a new one, and test it after any change.
+- **"Let's Talk" opens Lisa's booking page** (`https://cal.com/bridgevity%C2%AE/meeting`). Don't change the link unless Lisa gives a new one, and test it after any change.
 - **Every statistic needs a named source.**
 - **All text must meet WCAG AA contrast (4.5:1).**
 - **This repository is public.** Never add private notes, client details, passwords or keys.
